@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Web de Juegos</title>
+<style>
+body { font-family: Arial, sans-serif; background-color: #f0f8ff; text-align: center; }
+h1 { color: #0077cc; }
+.juego { margin: 20px; padding: 10px; border: 2px solid #0077cc; display: inline-block; width: 200px; cursor: pointer; border-radius: 10px; background-color: #ffffff; }
+iframe { width: 100%; height: 500px; margin-top: 20px; border: none; }
+</style>
+</head>
+<body>
+
+<h1>Mi Web de Juegos Estilo Poki</h1>
+
+<div class="juegos-lista">
+  <div class="juego" onclick="cargarJuego('https://poki.com/es/juego/subway-surfers')">Subway Surfer</div>
+  <div class="juego" onclick="cargarJuego('https://www.templerun2.org/')">Temple Run</div>
+  <div class="juego" onclick="cargarJuego('https://www.happywheelsgame.com/')">Happy Wheels</div>
+  <div class="juego" onclick="cargarJuego('https://www.miniclip.com/games/basketball-legends/en/')">Basketball Legends</div>
+  <div class="juego" onclick="cargarJuego('https://www.motox3mgame.com/')">Moto X3M</div>
+  <div class="juego" onclick="cargarJuego('https://www.playdragon.simulator/')">Dragón Simulador</div>
+  <div class="juego" onclick="cargarJuego('https://www.pou.me/')">Pou</div>
+  <div class="juego" onclick="cargarJuego('https://paper-io.com/')">Paper.io</div>
+</div>
+
+<iframe id="juegoFrame" src="" title="Juego"></iframe>
+
+<script>
+function cargarJuego(url) {
+  document.getElementById('juegoFrame').src = url;
+}
+</script>
+
+</body>
+</html>
